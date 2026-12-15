@@ -1,0 +1,13 @@
+sku,name,category,price,stock,reorder_level,status
+AT-1001,The Everyday Oxford,Shirts,58,34,12,Active
+AT-1002,Relaxed Linen Shirt,Shirts,72,8,12,Active
+AT-1003,Merino Crewneck,Knitwear,118,21,10,Active
+AT-1004,Straight Leg Chino,Trousers,88,5,12,Active
+AT-1005,Weekend Overshirt,Outerwear,142,16,8,Active
+AT-1006,Essential Tee - 3 Pack,Basics,46,42,15,Active
+AT-1007,The Travel Blazer,Outerwear,228,3,6,Active
+AT-1008,Pleated Wool Trouser,Trousers,136,11,10,Active
+AT-1009,Cotton Poplin Shirt,Shirts,64,27,12,Active
+AT-1010,Lambswool Scarf,Accessories,54,0,8,Paused
+AT-1011,Canvas Weekender,Accessories,124,9,6,Active
+AT-1012,Ribbed Tank - 2 Pack,Basics,38,31,12,Active

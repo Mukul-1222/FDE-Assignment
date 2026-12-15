@@ -1,0 +1,8 @@
+{
+  "name": "atelier-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent ready D2C inventory admin",
+  "scripts": { "start": "node backend/server.js", "dev": "node backend/server.js" },
+  "engines": { "node": ">=22" }
+}
